@@ -1,0 +1,16 @@
+{
+  "name": "addon-load-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node host.mjs"
+  },
+  "dependencies": {
+    "bare-os": "^3.9.1",
+    "bare-sidecar": "0.5.2",
+    "bare-stow": "0.1.1",
+    "ggml-addon": "file:./ggml-addon"
+  }
+}
